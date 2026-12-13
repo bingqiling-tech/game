@@ -5,49 +5,11 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover" />
 <meta name="robots" content="noindex,nofollow" />
 <link rel="icon" href="data:," />
-<title>斩妖潮 3D Demon Tide</title>
-<style>
-@font-face{font-family:Lilita;src:url(./LilitaOne-Regular.ttf)}
-html,body{margin:0;height:100%;background:#06263a;overflow:hidden;touch-action:none;user-select:none;-webkit-user-select:none;-webkit-tap-highlight-color:transparent;font-family:Lilita,"PingFang SC","Microsoft YaHei","Noto Sans CJK SC",sans-serif;color:#fff}
-#c,#ov{position:fixed;inset:0;display:block}#ov{pointer-events:none}
-#ui{position:fixed;inset:0;pointer-events:none}#ui *{pointer-events:auto}
-button{font-family:inherit;color:#fff;border:0;border-radius:14px;padding:10px 16px;font-size:17px;background:linear-gradient(#2c6f9a,#1b4a6e);box-shadow:0 3px 0 #0b2a40,0 0 0 2px #7fd0ff55 inset;cursor:pointer}
-button:disabled{opacity:.45}button:active{transform:translateY(2px)}
-.big{font-size:26px;padding:14px 40px;background:linear-gradient(#ffb03a,#e2531d);box-shadow:0 4px 0 #7a2408,0 0 24px #ff8a3088}
-#load{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(#0d4b6e,#041826);gap:14px;font-size:30px}
-#load div{width:220px;height:10px;border-radius:6px;background:#0008;overflow:hidden}#load i{display:block;height:100%;width:0;background:linear-gradient(90deg,#ffcf5a,#ff6a2a);transition:width .2s}
-.home{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:space-between;padding:calc(18px + env(safe-area-inset-top)) 16px calc(18px + env(safe-area-inset-bottom));pointer-events:none!important;background:linear-gradient(#041826cc,transparent 30%,transparent 55%,#041826ee)}
-.home>*{pointer-events:auto}.logo{text-align:center}.logo .t{font-size:62px;letter-spacing:4px;text-shadow:0 4px 0 #8a1d10,0 0 30px #ff7a30}.d3{font-size:28px;vertical-align:top;margin-left:6px;color:#ffd23a}.logo .st{font-size:18px;opacity:.85}
-.gold{position:absolute;top:calc(14px + env(safe-area-inset-top));right:16px;font-size:20px}
-.stages{display:flex;gap:10px;margin-top:auto;margin-bottom:14px;flex-wrap:wrap;justify-content:center}.stage{background:#0a2e46cc;border:2px solid #5fc8ff;border-radius:16px;padding:10px 14px;max-width:300px}.stage small{display:block;opacity:.8;font-size:13px;margin-top:4px}.stage.off{opacity:.45;border-color:#777}
-.row{display:flex;gap:10px;margin-top:12px}.ver{font-size:12px;opacity:.6;margin-top:8px}
-.modal{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:#02101cb0;gap:14px;animation:fi .2s}
-@keyframes fi{from{opacity:0}}.card-p{background:linear-gradient(#123d5c,#0a2438);border:2px solid #6fd0ff;border-radius:20px;padding:18px;width:min(420px,88vw);max-height:80vh;overflow:auto;text-align:center}
-.card-p h2{margin:0 0 10px}.up{display:flex;align-items:center;gap:10px;margin:8px 0;text-align:left;background:#0005;border-radius:12px;padding:8px}.ut{flex:1}.ut small{display:block;opacity:.75;font-size:13px}.ut i{opacity:.7;font-size:13px;font-style:normal}.back{margin-top:10px;background:#3a4b5a}
-.res p{font-size:20px;margin:6px}.res .big{margin-top:10px}
-.lvl h2{font-size:30px;margin:0;text-shadow:0 0 18px #ffb040}.cards{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;padding:0 10px}
-.cardb{width:min(200px,28vw);min-width:150px;min-height:190px;display:flex;flex-direction:column;align-items:center;gap:6px;padding:14px 10px;background:linear-gradient(#1f5a82,#123a58);border:2px solid #8fdcff;border-radius:18px;animation:cin .35s cubic-bezier(.34,1.56,.64,1) both}
-@keyframes cin{from{transform:translateY(80px) scale(.8);opacity:0}}.cardb b{font-size:20px}.cardb small{font-size:13px;opacity:.85}.cardb em{color:#ffd23a;font-style:normal}.cardb .evo{font-size:14px}.cardb.chosen{background:#fff;color:#123;transform:scale(1.06)}
-@media (max-width:600px){.cards{flex-direction:column;align-items:center}.cardb{width:78vw;min-height:0;flex-direction:row;flex-wrap:wrap;justify-content:flex-start;text-align:left}.cardb small{flex-basis:100%}}
-.evo-card{min-height:auto;border-color:#ffd23a;box-shadow:0 0 40px #ffb030}
-.ic{display:inline-block;overflow:hidden;flex:none}
-.hud{position:absolute;inset:0;pointer-events:none!important}.hud>*{pointer-events:none}.hud button{pointer-events:auto}
-.xp{position:absolute;top:env(safe-area-inset-top);left:0;right:0;height:14px;background:#0009}#xpf{height:100%;width:0;background:linear-gradient(90deg,#46d8ff,#a8f4ff);box-shadow:0 0 10px #46d8ff}#lv{position:absolute;left:10px;top:16px;font-size:18px;text-shadow:0 2px 0 #000}
-.top{position:absolute;top:calc(18px + env(safe-area-inset-top));left:0;right:0;display:flex;justify-content:center;gap:22px;font-size:24px;text-shadow:0 2px 0 #000}#pz{position:absolute;right:10px;top:-2px;padding:6px 12px;font-size:16px}
-#goal{position:absolute;top:calc(54px + env(safe-area-inset-top));width:100%;text-align:center;font-size:16px;color:#ffe9a0;text-shadow:0 2px 0 #000}
-#bossbar{position:absolute;top:calc(78px + env(safe-area-inset-top));left:50%;transform:translateX(-50%);width:min(520px,86vw);text-align:center;display:none}#bossbar.on{display:block}#bossbar div{height:14px;background:#000a;border:2px solid #9fd8ff;border-radius:8px;overflow:hidden}#bhp{display:block;height:100%;background:linear-gradient(90deg,#3a8cff,#9fe0ff)}
-#hpbar{position:absolute;left:0;top:0;width:60px;height:7px;background:#000a;border-radius:4px;overflow:hidden}#hpf{display:block;height:100%;background:#5dff6a}
-#ult{position:absolute;right:calc(18px + env(safe-area-inset-right));bottom:calc(22px + env(safe-area-inset-bottom));width:86px;height:86px;border-radius:50%;padding:0;background:radial-gradient(#5a1a10,#2a0a06);font-size:18px}#ult svg{position:absolute;inset:0;transform:rotate(-90deg)}#ult .bg{fill:none;stroke:#0008;stroke-width:8}#ult .fg{fill:none;stroke:#ff9a30;stroke-width:8;stroke-linecap:round}#ult span{position:relative}
-#ult.ready{animation:pulse .8s infinite alternate;background:radial-gradient(#ffcf5a,#e2531d)}@keyframes pulse{to{box-shadow:0 0 30px #ffb030;transform:scale(1.08)}}
-#banner{position:absolute;top:34%;width:100%;text-align:center;font-size:30px;opacity:0;text-shadow:0 3px 0 #000,0 0 20px #ff8a30;transition:opacity .2s,transform .3s;transform:scale(.8)}#banner.show{opacity:1;transform:scale(1)}#banner.big{font-size:44px;color:#ffe08a}
-#flash{position:absolute;inset:0;opacity:0}#flash.hurt{animation:hf .3s}#flash.ult{animation:uf .7s}@keyframes hf{from{opacity:1;box-shadow:inset 0 0 120px #ff2010}}@keyframes uf{from{opacity:1;background:radial-gradient(transparent 40%,#ff8a2066)}}
-#joy{position:absolute;width:120px;height:120px;margin:-60px 0 0 -60px;border-radius:50%;border:3px solid #ffffff55;background:#ffffff14;display:none}#joy.on{display:block}#joy i{position:absolute;left:35px;top:35px;width:50px;height:50px;border-radius:50%;background:#ffffffaa}
-.hint{position:absolute;bottom:calc(10px + env(safe-area-inset-bottom));width:100%;text-align:center;font-size:14px;opacity:.7}
-</style>
-  <script type="module" crossorigin src="./assets/index-DjFnQEwe.js"></script>
+<title>斩妖潮 Demon Tide</title>
+<style>html,body{touch-action:none;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent;background:#0b1424;height:100%;margin:0;overflow:hidden}#game{width:100%;height:100%}</style>
+  <script defer src="./assets/index-VC4J8YTf.js"></script>
 </head>
 <body>
-<canvas id="c"></canvas><canvas id="ov"></canvas><div id="ui"></div>
-<div id="load"><b>斩妖潮 3D</b><div><i></i></div></div>
+<div id="game"></div>
 </body>
 </html>
